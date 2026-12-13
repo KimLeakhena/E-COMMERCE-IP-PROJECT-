@@ -100,7 +100,7 @@ export default {
   methods: {
     async onSubmit(e) {
       e.preventDefault();
-      const res = await fetch("https://api.ahna.store/auth/register", {
+      const res = await fetch("http://localhost:3000/auth/register", {
         method: "POST",
         headers: {
           "Content-type": "application/json",
@@ -122,7 +122,7 @@ export default {
       }
 
       alert("Successfully registered~");
-      this.$router.push({ name: "auth/login" });
+      this.$router.push({ name: "/homepage" });
     },
   },
 };
